@@ -113,7 +113,7 @@ export function Sidebar() {
                     }`}
                   >
                     <span>{section.title}</span>
-                    <span aria-hidden="true">→</span>
+                    <span aria-hidden="true"></span>
                   </NavLink>
                 </div>
               );
