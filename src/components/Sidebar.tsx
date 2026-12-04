@@ -3,6 +3,7 @@ import { NavLink, useLocation } from 'react-router-dom';
 const visualArtsSection = {
   id: 'artista-visual',
   title: 'Artista Visual',
+  mainPath: '/artista-visual',
   links: [
     { label: 'Passararse', to: '/artista-visual/passararse' },
     { label: 'Pinturas', to: '/artista-visual/pinturas' },
@@ -15,9 +16,11 @@ const visualArtsSection = {
 const designSection = {
   id: 'designer',
   title: 'Designer & Ilustrador',
+  mainPath: '/designer',
   links: [
     { label: 'Projeto Begônia', to: '/designer/begonia' },
-    { label: 'Design Gráfico / Editorial', to: '/designer/design-grafico' },
+    { label: 'Design Editorial', to: '/designer/design-editorial' },
+    { label: 'Posters & Banners', to: '/designer/posters' },
     { label: 'Ilustrações Digitais', to: '/designer/ilustracoes' },
     { label: 'Todos Trabalhos', to: '/designer' },
   ],
@@ -32,14 +35,15 @@ const socialLinks = [
 
 export function Sidebar() {
   const { pathname } = useLocation();
-  const isDesignFirst = pathname.startsWith('/designer');
+  const isDesign = pathname.startsWith('/designer');
+  const isVisualArts = pathname.startsWith('/artista-visual');
 
-  const sections = isDesignFirst
+  const sections = isDesign
     ? [designSection, visualArtsSection]
     : [visualArtsSection, designSection];
 
   const linkClass = ({ isActive }: { isActive: boolean }) => {
-    if (isDesignFirst) {
+    if (isDesign) {
       return `block px-3 py-2 text-sm transition-colors ${
         isActive
           ? 'bg-white/15 text-white font-medium'
@@ -57,7 +61,7 @@ export function Sidebar() {
   return (
     <header
       className={`w-full font-caudex md:w-72 md:shrink-0 md:h-screen md:sticky md:top-0 p-6 flex flex-col justify-between overflow-y-auto border-b md:border-b-0 md:border-r transition-colors duration-300 ${
-        isDesignFirst
+        isDesign
           ? 'bg-neutral-900 text-neutral-100 border-white/10'
           : 'bg-white text-black border-black/10'
       }`}
@@ -69,54 +73,85 @@ export function Sidebar() {
             alt="Foto de perfil de João Sodré"
             className="h-50 mb-5"
           />
-          <NavLink to="/"
+          <NavLink
+            to="/"
             className={`text-3xl font-bold tracking-wide ${
-              isDesignFirst ? 'text-white' : 'text-black'
+              isDesign ? 'text-white' : 'text-black'
             }`}
           >
             João Sodré
           </NavLink>
           <hr
             className={`w-[80%] my-3 ${
-              isDesignFirst ? 'border-neutral-700' : 'border-neutral-800'
+              isDesign ? 'border-neutral-700' : 'border-neutral-800'
             }`}
           />
           <h2 className="text-xs uppercase tracking-widest text-neutral-400">
-            {isDesignFirst
+            {isDesign
               ? 'Designer & Artista Visual'
               : 'Artista Visual & Designer'}
           </h2>
         </div>
 
         <nav className="mt-6 space-y-5">
-          {sections.map((section) => (
-            <div key={section.id}>
-              <p
-                className={`px-2 mb-1.5 text-[11px] font-semibold uppercase tracking-wider ${
-                  isDesignFirst ? 'text-neutral-300' : 'text-black'
-                }`}
-              >
-                {section.title}
-              </p>
-              <div
-                className={`border rounded-md overflow-hidden divide-y ${
-                  isDesignFirst
-                    ? 'border-white/20 divide-white/10'
-                    : 'border-black/20 divide-black/10'
-                }`}
-              >
-                {section.links.map((item) => (
-                  <NavLink key={item.to} to={item.to} end className={linkClass}>
-                    {item.label}
+          {sections.map((section) => {
+            // Recolhe a seção oposta quando o visitante já entrou em uma das áreas
+            const isCollapsed =
+              (isDesign && section.id === 'artista-visual') ||
+              (isVisualArts && section.id === 'designer');
+
+            if (isCollapsed) {
+              return (
+                <div key={section.id}>
+                  <NavLink
+                    to={section.mainPath}
+                    className={`flex items-center justify-between px-3 py-2.5 rounded-md border text-xs font-semibold uppercase tracking-wider transition-colors ${
+                      isDesign
+                        ? 'border-white/20 text-neutral-300 hover:text-white hover:bg-white/10'
+                        : 'border-black/20 text-black hover:bg-black/5'
+                    }`}
+                  >
+                    <span>{section.title}</span>
+                    <span aria-hidden="true">→</span>
                   </NavLink>
-                ))}
+                </div>
+              );
+            }
+
+            return (
+              <div key={section.id}>
+                <p
+                  className={`px-2 mb-1.5 text-[11px] font-semibold uppercase tracking-wider ${
+                    isDesign ? 'text-neutral-300' : 'text-black'
+                  }`}
+                >
+                  {section.title}
+                </p>
+                <div
+                  className={`border rounded-md overflow-hidden divide-y ${
+                    isDesign
+                      ? 'border-white/20 divide-white/10'
+                      : 'border-black/20 divide-black/10'
+                  }`}
+                >
+                  {section.links.map((item) => (
+                    <NavLink
+                      key={item.to}
+                      to={item.to}
+                      end
+                      className={linkClass}
+                    >
+                      {item.label}
+                    </NavLink>
+                  ))}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
 
           <div
             className={`pt-2 border-t ${
-              isDesignFirst ? 'border-white/15' : 'border-black/15'
+              isDesign ? 'border-white/15' : 'border-black/15'
             }`}
           >
             <NavLink to="/sobre" className={linkClass}>
@@ -128,7 +163,7 @@ export function Sidebar() {
 
       <div
         className={`mt-6 pt-4 border-t flex flex-wrap justify-center md:justify-start gap-4 text-xs ${
-          isDesignFirst
+          isDesign
             ? 'border-white/15 text-neutral-400'
             : 'border-black/15 text-neutral-600'
         }`}
@@ -140,7 +175,7 @@ export function Sidebar() {
             target="_blank"
             rel="noreferrer"
             className={`transition-colors ${
-              isDesignFirst ? 'hover:text-white' : 'hover:text-black'
+              isDesign ? 'hover:text-white' : 'hover:text-black'
             }`}
           >
             {social.label}

@@ -22,6 +22,8 @@ const titles: Record<string, string> = {
   begonia: 'Projeto Begônia',
   ilustracoes: 'Ilustrações Digitais',
   'design-grafico': 'Design Gráfico & Editorial',
+  'design-editorial': 'Design Editorial',
+  'posters': 'Posters & Banners',
 };
 
 export function Gallery() {
@@ -236,7 +238,7 @@ export function Gallery() {
               <p className="text-xs leading-relaxed">
                 {[
                   'João Sodré.',
-                  <em key="title" className="font-medium italic">
+                  <em key="title" className="font-bold italic">
                     {art.title}
                   </em>,
                   art.year,
