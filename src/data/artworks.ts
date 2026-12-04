@@ -28,6 +28,26 @@ export interface Artwork {
 
 export const artworks: Artwork[] = [
   // --- ARTISTA VISUAL ---
+{
+    id: 'mecontadatuajanela',
+    title: 'Me conta da tua janela',
+    image: '/img/artesvisuais/passararse/mecontadatuajanela.png',
+    imageextra: [
+      '/img/artesvisuais/passararse/mecontadatuajanela6.png',
+      '/img/artesvisuais/passararse/mecontadatuajanela2.png',
+      '/img/artesvisuais/passararse/mecontadatuajanela3.png',
+      '/img/artesvisuais/passararse/mecontadatuajanela4.png',
+      '/img/artesvisuais/passararse/mecontadatuajanela5.png',
+      '/img/artesvisuais/passararse/mecontadatuajanela1.png',
+    ],
+    area: 'artista-visual',
+    categories: ['passararse', 'deslocc', 'pinturas'],
+    dimensions: '20 X 20cm cada',
+    year: 2026,
+    technique: 'Acrílica',
+    description:
+      'Série em andamento desenvolvida a partir de encontros com pássaros que cruzei — ou que me encontraram — em lugares que considero casa. Durante essas vivências, registrei algumas presenças por meio de fotografias e outras apenas em anotações. A partir desses registros, parti para a pesquisa sobre cada espécie para entender melhor seus hábitos e, no ateliê, traduzi essas experiências individuais em pinturas sobre telas de 20 × 20 cm, formando um conjunto aberto que segue se expandindo.',
+  },
   {
     id: 'comunidade-das-cocotas',
     title: 'Comunidade das Cocotas',
