@@ -19,20 +19,39 @@ const titles: Record<string, string> = {
   pinturas: 'Pinturas',
   gravuras: 'Gravuras',
   deslocc: 'DESLOCC',
+  estudos: 'Estudos',
   begonia: 'Projeto Begônia',
   ilustracoes: 'Ilustrações Digitais',
   'design-grafico': 'Design Gráfico & Editorial',
   'design-editorial': 'Design Editorial',
-  'posters': 'Posters & Banners',
+  posters: 'Posters & Banners',
 };
 
 export function Gallery() {
   const { area, category } = useParams();
   const [selectedArtwork, setSelectedArtwork] = useState<Artwork | null>(null);
   const [activeImage, setActiveImage] = useState<string>('');
+  const [colCount, setColCount] = useState<number>(() => {
+    if (typeof window === 'undefined') return 3;
+    if (window.innerWidth >= 1024) return 3;
+    if (window.innerWidth >= 640) return 2;
+    return 1;
+  });
 
   const isDesign = area === 'designer';
   const mappedArea = area ? urlToArea[area] : undefined;
+
+  // Atualiza a quantidade de colunas conforme o tamanho da tela
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth >= 1024) setColCount(3);
+      else if (window.innerWidth >= 640) setColCount(2);
+      else setColCount(1);
+    };
+
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
 
   // Volta para a grade automaticamente se o usuário trocar de categoria na Sidebar
   useEffect(() => {
@@ -57,7 +76,7 @@ export function Gallery() {
       ? titles[area]
       : 'Todos os Trabalhos';
 
-// --- VISUALIZAÇÃO EXPANDIDA (OCUPA O ESPAÇO DA GALERIA SEM SOBRAS LATERAIS) ---
+  // --- VISUALIZAÇÃO EXPANDIDA (OCUPA O ESPAÇO DA GALERIA SEM SOBRAS LATERAIS) ---
   if (selectedArtwork) {
     const allImages = [
       selectedArtwork.image,
@@ -77,9 +96,7 @@ export function Gallery() {
           ← Voltar para {heading}
         </button>
 
-        {/* Flex em vez de Grid: a imagem define sua própria largura e o texto encosta ao lado */}
         <div className="flex flex-col lg:flex-row gap-8 items-start">
-          {/* Coluna da Imagem (largura ajustada ao tamanho real da obra) */}
           <div className="w-full lg:w-auto lg:max-w-[65%] shrink-0 space-y-4">
             <img
               src={activeImage || selectedArtwork.image}
@@ -112,7 +129,6 @@ export function Gallery() {
             )}
           </div>
 
-          {/* Coluna Direita: Informações básicas + Descrição ocupando o restante */}
           <div className="flex-1 min-w-65 max-w-xl space-y-5 lg:sticky lg:top-10">
             <div>
               <h2
@@ -200,7 +216,7 @@ export function Gallery() {
     );
   }
 
-  // --- GRADE PADRÃO DA GALERIA ---
+  // --- GRADE PADRÃO DA GALERIA (MASONRY HORIZONTAL: 1, 2, 3 LADO A LADO) ---
   return (
     <section className="p-6 md:p-10 font-caudex">
       <header className="mb-8 max-w-2xl">
@@ -213,49 +229,55 @@ export function Gallery() {
         </h2>
       </header>
 
-      <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
-        {filteredArtworks.map((art) => (
-          <figure
-            key={art.id}
-            onClick={() => handleSelectArtwork(art)}
-            className={`break-inside-avoid group relative cursor-pointer overflow-hidden transition-colors duration-300 ${
-              isDesign ? 'bg-neutral-900' : 'bg-[#ededed]'
-            }`}
-          >
-            <img
-              src={art.image}
-              alt={art.title}
-              loading="lazy"
-              className="w-full h-auto object-cover"
-            />
-            <figcaption
-              className={`p-3 transition-colors duration-300 ${
-                isDesign
-                  ? 'text-neutral-200 bg-neutral-900'
-                  : 'text-black bg-[#ededed]'
-              }`}
-            >
-              <p className="text-xs leading-relaxed">
-                {[
-                  'João Sodré.',
-                  <em key="title" className="font-bold italic">
-                    {art.title}
-                  </em>,
-                  art.year,
-                  art.technique,
-                  art.dimensions,
-                  art.littletechnique,
-                  'Pelotas-RS.',
-                ]
-                  .filter(Boolean)
-                  .reduce<React.ReactNode[]>((acc, item, index) => {
-                    if (index === 0) return [item];
-                    if (index === 1) return [...acc, ' ', item];
-                    return [...acc, '. ', item];
-                  }, [])}
-              </p>
-            </figcaption>
-          </figure>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
+        {Array.from({ length: colCount }, (_, colIndex) => (
+          <div key={colIndex} className="space-y-6">
+            {filteredArtworks
+              .filter((_, index) => index % colCount === colIndex)
+              .map((art) => (
+                <figure
+                  key={art.id}
+                  onClick={() => handleSelectArtwork(art)}
+                  className={`group relative cursor-pointer overflow-hidden transition-colors duration-300 ${
+                    isDesign ? 'bg-neutral-900' : 'bg-[#ededed]'
+                  }`}
+                >
+                  <img
+                    src={art.image}
+                    alt={art.title}
+                    loading="lazy"
+                    className="w-full h-auto object-cover"
+                  />
+                  <figcaption
+                    className={`p-3 transition-colors duration-300 ${
+                      isDesign
+                        ? 'text-neutral-200 bg-neutral-900'
+                        : 'text-black bg-[#ededed]'
+                    }`}
+                  >
+                    <p className="text-xs leading-relaxed">
+                      {[
+                        'João Sodré.',
+                        <em key="title" className="font-bold italic">
+                          {art.title}
+                        </em>,
+                        art.year,
+                        art.technique,
+                        art.dimensions,
+                        art.littletechnique,
+                        'Pelotas-RS.',
+                      ]
+                        .filter(Boolean)
+                        .reduce<React.ReactNode[]>((acc, item, index) => {
+                          if (index === 0) return [item];
+                          if (index === 1) return [...acc, ' ', item];
+                          return [...acc, '. ', item];
+                        }, [])}
+                    </p>
+                  </figcaption>
+                </figure>
+              ))}
+          </div>
         ))}
       </div>
     </section>

@@ -9,6 +9,7 @@ const visualArtsSection = {
     { label: 'Pinturas', to: '/artista-visual/pinturas' },
     { label: 'Gravuras', to: '/artista-visual/gravuras' },
     { label: 'DESLOCC', to: '/artista-visual/deslocc' },
+    { label: 'Estudos', to: '/artista-visual/estudos' },
     { label: 'Todos Trabalhos', to: '/artista-visual' },
   ],
 };

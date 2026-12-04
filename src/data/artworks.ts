@@ -92,6 +92,48 @@ export const artworks: Artwork[] = [
   },
 
   // --- ILUSTRADOR & DESIGNER ---
+  {
+    id: 'emotes-twitch',
+    title: 'Emotes — Canal da Twitch',
+    image: '/img/design/emotestwitch.png',
+    area: 'designer',
+    categories: ['ilustracoes'],
+    year: 2024,
+    technique: 'Ilustração Digital',
+    littletechnique: 'Conjunto de emotes personalizados para transmissão ao vivo',
+    description:
+      'Coleção de emotes digitais criados exclusivamente para o meu canal na Twitch, desenvolvidos com foco em expressividade e boa leitura em tamanhos reduzidos no chat.',
+  },
+  {
+    id: 'hex-girls',
+    title: 'Hex Girls',
+    image: '/img/design/hexgirls.webp',
+    area: 'designer',
+    categories: ['ilustracoes'],
+    year: 2024,
+    technique: 'Ilustração Digital',
+  },
+  {
+    id: 'homenagem-jorge-braga',
+    title: 'Personagens de Jorge Braga (Edição Comemorativa)',
+    image: '/img/design/ilustracaojorge.png',
+    area: 'designer',
+    categories: ['ilustracoes'],
+    technique: 'Ilustração Digital',
+    littletechnique: 'Ilustração comemorativa reunindo personagens da obra do autor',
+    description:
+      'Ilustração especial criada para o escritor Jorge Braga em celebração ao aniversário de sua carreira literária, reunindo em uma mesma cena os principais personagens de suas histórias.',
+  },
+  {
+    id: 'pequeno-principe-poster',
+    title: 'O Pequeno Príncipe',
+    image: '/img/design/posters/front_pequenoprincipe.png',
+    imageextra: ['/img/design/posters/verse_pequenoprincipe.png'],
+    area: 'designer',
+    categories: ['posters', 'design-grafico', 'ilustracoes'],
+    year: 2026,
+    technique: 'Material de Divulgação - Peça de Teatro',
+  },
     // --- PROJETO BEGÔNIA (IFSUL) ---
   {
     id: 'begonia-identidade-visual',
@@ -170,15 +212,7 @@ export const artworks: Artwork[] = [
     year: 2024,
     technique: 'Design Editorial / Pintura Gouache',
   },
-  {
-    id: 'hex-girls',
-    title: 'Hex Girls',
-    image: '/img/design/hexgirls.webp',
-    area: 'designer',
-    categories: ['ilustracoes'],
-    year: 2024,
-    technique: 'Ilustração Digital',
-  },
+
   {
     id: 'lemur-wizard',
     title: 'Lemur Wizard',
@@ -203,39 +237,25 @@ export const artworks: Artwork[] = [
     description:
       'Série de ilustrações digitais desenvolvidas especialmente para produção de adesivos distribuídos durante o SATHON 2026, Semana Acadêmica de Tecnologia e Inovação do UniSenac Campus Pelotas.',
   },
-{
-    id: 'emotes-twitch',
-    title: 'Emotes — Canal da Twitch',
-    image: '/img/design/emotestwitch.png',
-    area: 'designer',
-    categories: ['ilustracoes'],
-    year: 2024,
-    technique: 'Ilustração Digital',
-    littletechnique: 'Conjunto de emotes personalizados para transmissão ao vivo',
-    description:
-      'Coleção de emotes digitais criados exclusivamente para o meu canal na Twitch, desenvolvidos com foco em expressividade e boa leitura em tamanhos reduzidos no chat.',
-  },
-  {
-    id: 'homenagem-jorge-braga',
-    title: 'Personagens de Jorge Braga (Edição Comemorativa)',
-    image: '/img/design/ilustracaojorge.png',
-    area: 'designer',
-    categories: ['ilustracoes', 'design-editorial'],
-    technique: 'Ilustração Digital',
-    littletechnique: 'Ilustração comemorativa reunindo personagens da obra do autor',
-    description:
-      'Ilustração especial criada para o escritor Jorge Braga em celebração ao aniversário de sua carreira literária, reunindo em uma mesma cena os principais personagens de suas histórias.',
-  },
   // --- POSTERS & MATERIAL GRÁFICO ---
   {
-    id: 'pequeno-principe-poster',
-    title: 'O Pequeno Príncipe',
-    image: '/img/design/posters/front_pequenoprincipe.png',
-    imageextra: ['/img/design/posters/verse_pequenoprincipe.png'],
+    id: 'chevy-poster',
+    title: 'Nossa vida não vale um Chevrolet',
+    image: '/img/design/posters/chevyfront.png',
+    imageextra: ['/img/design/posters/chevyback.png'],
     area: 'designer',
     categories: ['posters', 'design-grafico', 'ilustracoes'],
     year: 2026,
     technique: 'Material de Divulgação - Peça de Teatro',
+  },
+  {
+    id: 'princesa-conversa',
+    title: 'Princesa: Por Debaixo dos Panos (Conversa)',
+    image: '/img/design/posters/princesaconversa.png',
+    area: 'designer',
+    categories: ['posters', 'design-grafico'],
+    year: 2025,
+    technique: 'Material de Divulgação',
   },
   {
     id: 'isabel-petry-conversa',
@@ -255,16 +275,7 @@ export const artworks: Artwork[] = [
     year: 2026,
     technique: 'Banner de Exposição',
   },
-  {
-    id: 'chevy-poster',
-    title: 'Nossa vida não vale um Chevrolet',
-    image: '/img/design/posters/chevyfront.png',
-    imageextra: ['/img/design/posters/chevyback.png'],
-    area: 'designer',
-    categories: ['posters', 'design-grafico', 'ilustracoes'],
-    year: 2026,
-    technique: 'Material de Divulgação - Peça de Teatro',
-  },
+
   {
     id: 'conversacoes',
     title: 'ConversAções: Arte e convívio com as cidades',
@@ -281,15 +292,6 @@ export const artworks: Artwork[] = [
     area: 'designer',
     categories: ['posters', 'design-grafico'],
     year: 2026,
-    technique: 'Material de Divulgação',
-  },
-  {
-    id: 'princesa-conversa',
-    title: 'Princesa: Por Debaixo dos Panos (Conversa)',
-    image: '/img/design/posters/princesaconversa.png',
-    area: 'designer',
-    categories: ['posters', 'design-grafico'],
-    year: 2025,
     technique: 'Material de Divulgação',
   },
   {
