@@ -5,6 +5,7 @@ export type Category =
   | 'gravuras'
   | 'passararse'
   | 'deslocc'
+  | 'estudos'
   | 'begonia'
   | 'ilustracoes'
   | 'design-grafico'
@@ -38,6 +39,8 @@ export const artworks: Artwork[] = [
     year: 2024,
     technique: 'Stencil',
     littletechnique: 'Matriz feita em papel paraná, gravado em sulfite A4',
+    description:
+      'Trabalho desenvolvido a partir de uma experiência de deslocamento pelo Quadrado, em Pelotas, proposta pela professora Eduarda (Duda) Gonçalves na disciplina de Fundamentos da Linguagem Visual I. Durante a caminhada, o que mais chamou minha atenção foram os grandes ninhos de cocotas (caturritas) que habitavam o espaço. De volta ao ateliê, traduzi essa observação recortando uma matriz em papel Paraná e realizando a impressão em estêncil sobre papel sulfite A4.',
   },
   {
     id: 'gravura-cocotas',
@@ -48,14 +51,20 @@ export const artworks: Artwork[] = [
     dimensions: '36,5 X 66,5cm',
     year: 2026,
     technique: 'Xilogravura',
+    littletechnique: 'Matriz entalhada em fundo de gaveta de MDF',
+    description:
+      'Desdobramento da pesquisa visual em torno das cocotas (caturritas) e suas construções coletivas. Entalhada a partir do reaproveitamento do fundo de uma gaveta de MDF, a matriz permitiu explorar os sulcos e as marcas da goiva para traduzir para a linguagem da xilogravura a textura orgânica dos ninhos e a espontaneidade das aves.',
   },
   {
     id: 'natureza-morta',
     title: 'Natureza Morta',
     image: '/img/artesvisuais/naturezamorta.webp',
     area: 'artista-visual',
-    categories: ['pinturas'],
+    categories: ['pinturas', 'estudos'],
     technique: 'Acrílica',
+    littletechnique: 'Pintura de observação realizada na disciplina de Ateliê de Pintura',
+    description:
+      'Pintura de observação desenvolvida a partir de uma montagem preparada pelo professor Clóvis na disciplina de Ateliê de Pintura. O exercício focou em traduzir para a tinta acrílica a espontaneidade das formas, os contrastes de luz e as diferentes texturas dos elementos dispostos — com destaque para o caimento do tecido —, servindo também como estudo contínuo sobre transparências e reflexos.',
   },
   {
     id: 'resgate',
@@ -64,14 +73,19 @@ export const artworks: Artwork[] = [
     area: 'artista-visual',
     categories: ['pinturas'],
     technique: 'Acrílica',
+    description:
+      'Pintura realizada a partir de um registro em fita VHS resgatado da minha infância — o instante em que minha mãe me ensinava a soprar a vela de aniversário. A cena reúne elementos profundamente ligados à minha memória afetiva e à sensação de lar: a porta verde ao fundo, marca característica da casa, e o antigo fogão onde guardo a lembrança de ver minha dinda preparando salgados.',
   },
   {
     id: 'natureza-copia',
     title: 'Natureza (Estudo)',
     image: '/img/artesvisuais/naturezacopia.webp',
     area: 'artista-visual',
-    categories: ['pinturas'],
+    categories: ['pinturas', 'estudos'],
     technique: 'Acrílica',
+    littletechnique: 'Estudo de fatura e pincelada na disciplina de Ateliê de Pintura',
+    description:
+      'Exercício de reprodução e investigação técnica realizado na disciplina de Ateliê de Pintura, ministrada pelo professor Clóvis. A proposta consistiu em estudar a obra de um artista consagrado buscando aproximar-se ao máximo de sua construção pictórica, analisando atentamente a direção das pinceladas, o ritmo dos traços e a fatura da tinta.',
   },
   {
     id: 'chesterfield-quadrado',
@@ -86,9 +100,18 @@ export const artworks: Artwork[] = [
     title: 'Giantic Bee',
     image: '/img/artesvisuais/gianticbee.webp',
     area: 'artista-visual',
-    categories: ['pinturas'],
+    categories: ['pinturas', 'estudos'],
     year: 2022,
     technique: 'Aquarela',
+  },
+  {
+    id: 'redondezaspintura',
+    title: 'Redondezas',
+    image: '/img/artesvisuais/redondezass.png',
+    area: 'artista-visual',
+    categories: ['pinturas', 'estudos'],
+    year: 2022,
+    technique: 'Gouache',
   },
 
   // --- ILUSTRADOR & DESIGNER ---
@@ -132,9 +155,26 @@ export const artworks: Artwork[] = [
     area: 'designer',
     categories: ['posters', 'design-grafico', 'ilustracoes'],
     year: 2026,
-    technique: 'Material de Divulgação - Peça de Teatro',
+    technique: 'Ilustração Digital & Design Gráfico',
+    littletechnique: 'Material frente e verso impresso e desdobramentos digitais (Instagram e Stories)',
+    description:
+      'Identidade visual e material de divulgação desenvolvidos em 2026 para a montagem em teatro de sombras de O Pequeno Príncipe, dirigida por Amanda Knopp e Carlos M. Agrello na disciplina de Encenação Teatral II, sob orientação da professora Yaska Antunes. O projeto abrangeu a ilustração autoral, a construção de texturas e a diagramação frente e verso da peça impressa (incluindo a ficha técnica no verso), além das adaptações para feed e Stories no Instagram.',
   },
-    // --- PROJETO BEGÔNIA (IFSUL) ---
+  {
+    id: 'chevy-poster',
+    title: 'Nossa vida não vale um Chevrolet',
+    image: '/img/design/posters/chevyfront.png',
+    imageextra: ['/img/design/posters/chevyback.png'],
+    area: 'designer',
+    categories: ['posters', 'design-grafico', 'ilustracoes'],
+    year: 2026,
+    technique: 'Ilustração Digital & Design Gráfico',
+    littletechnique: 'Material frente e verso de divulgação — Encenação Teatral I',
+    description:
+      'Material gráfico frente e verso criado para a montagem de Nossa Vida Não Vale um Chevrolet, dirigida por Amanda Knopp na disciplina de Encenação Teatral I — projeto em que a obra literária de Mário Bortolotto foi adaptada para a cena teatral. O trabalho envolveu ilustração e composição visual',
+  },
+
+  // --- PROJETO BEGÔNIA (IFSUL) ---
   {
     id: 'begonia-identidade-visual',
     title: 'Begônia — Identidade Visual & Brandbook',
@@ -212,12 +252,10 @@ export const artworks: Artwork[] = [
     year: 2024,
     technique: 'Design Editorial / Pintura Gouache',
   },
-
   {
     id: 'lemur-wizard',
     title: 'Lemur Wizard',
     image: '/img/design/lemur/lemurwizard.webp',
-    // Confirme o nome exato do arquivo "1. Lemur Final Board..." caso queira mantê-lo aqui
     imageextra: ['/img/design/lemur/1. Lemur Final Board Apresentacao.webp'],
     area: 'designer',
     categories: ['ilustracoes'],
@@ -237,17 +275,8 @@ export const artworks: Artwork[] = [
     description:
       'Série de ilustrações digitais desenvolvidas especialmente para produção de adesivos distribuídos durante o SATHON 2026, Semana Acadêmica de Tecnologia e Inovação do UniSenac Campus Pelotas.',
   },
+
   // --- POSTERS & MATERIAL GRÁFICO ---
-  {
-    id: 'chevy-poster',
-    title: 'Nossa vida não vale um Chevrolet',
-    image: '/img/design/posters/chevyfront.png',
-    imageextra: ['/img/design/posters/chevyback.png'],
-    area: 'designer',
-    categories: ['posters', 'design-grafico', 'ilustracoes'],
-    year: 2026,
-    technique: 'Material de Divulgação - Peça de Teatro',
-  },
   {
     id: 'princesa-conversa',
     title: 'Princesa: Por Debaixo dos Panos (Conversa)',
@@ -268,14 +297,13 @@ export const artworks: Artwork[] = [
   },
   {
     id: 'aqui-no-sul-poster',
-    title: 'Aqui, no Sul, os Azuis, Roxos e Cinzas Também',
+    title: 'Aqui, no Sul, os Azuis, Roxos e Cinzas Também (Exposição)',
     image: '/img/design/posters/aquinosulposter.png',
     area: 'designer',
     categories: ['posters', 'design-grafico'],
     year: 2026,
     technique: 'Banner de Exposição',
   },
-
   {
     id: 'conversacoes',
     title: 'ConversAções: Arte e convívio com as cidades',
