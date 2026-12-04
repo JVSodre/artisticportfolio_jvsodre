@@ -28,8 +28,8 @@ export const artworks: Artwork[] = [
   {
     id: 'comunidade-das-cocotas',
     title: 'Comunidade das Cocotas',
-    image: '/img/comunidadedascocotas.jpg',
-    imageextra: ['/img/deslocamento_quadrado.png'],
+    image: '/img/comunidadedascocotas.webp',
+    imageextra: ['/img/deslocamento_quadrado.webp'],
     area: 'artista-visual',
     categories:['passararse', 'deslocc', 'gravuras'],
     dimensions: '29,7 X 21cm',
@@ -40,7 +40,7 @@ export const artworks: Artwork[] = [
   {
     id: 'gravura-cocotas',
     title: 'Comunidade das Cocotas',
-    image: '/img/gravuracocotas.jpg',
+    image: '/img/gravuracocotas.webp',
     area: 'artista-visual',
     categories: ['passararse', 'deslocc', 'gravuras'],
     dimensions: '36,5 X 66,5cm',
@@ -50,7 +50,7 @@ export const artworks: Artwork[] = [
   {
     id: 'natureza-morta',
     title: 'Natureza Morta',
-    image: '/img/naturezamorta.png',
+    image: '/img/naturezamorta.webp',
     area: 'artista-visual',
     categories: ['pinturas'],
     technique: 'Acrílica',
@@ -66,7 +66,7 @@ export const artworks: Artwork[] = [
   {
     id: 'natureza-copia',
     title: 'Natureza (Estudo)',
-    image: '/img/naturezacopia.png',
+    image: '/img/naturezacopia.webp',
     area: 'artista-visual',
     categories: ['pinturas'],
     technique: 'Acrílica',
@@ -74,7 +74,7 @@ export const artworks: Artwork[] = [
   {
     id: 'chesterfield-quadrado',
     title: 'Chesterfield Quadrado',
-    image: '/img/chesterfieldquadrado.png',
+    image: '/img/chesterfieldquadrado.webp',
     area: 'artista-visual',
     categories: ['pinturas'],
     technique: 'Acrílica',
@@ -92,7 +92,7 @@ export const artworks: Artwork[] = [
   {
     id: 'livro-redondezas',
     title: 'Capa — Redondezas',
-    image: '/img/livroredondezas.png',
+    image: '/img/livroredondezas.webp',
     area: 'designer',
     categories: ['design-grafico', 'ilustracoes'],
     technique: 'Design Editorial / Ilustração Digital',
@@ -100,7 +100,7 @@ export const artworks: Artwork[] = [
   {
     id: 'giantic-bee',
     title: 'Giantic Bee',
-    image: '/img/gianticbee.png',
+    image: '/img/gianticbee.webp',
     area: 'designer',
     categories: ['ilustracoes'],
     technique: 'Aquarela',
@@ -108,7 +108,7 @@ export const artworks: Artwork[] = [
   {
     id: 'hex-girls',
     title: 'Hex Girls',
-    image: '/img/hexgirls.jpg',
+    image: '/img/hexgirls.webp',
     area: 'designer',
     categories: ['ilustracoes'],
     technique: 'Ilustração Digital',
@@ -116,7 +116,7 @@ export const artworks: Artwork[] = [
   {
     id: 'lemur-wizard',
     title: 'Lemur Wizard',
-    image: '/img/lemurwizard.png',
+    image: '/img/lemurwizard.webp',
     area: 'designer',
     categories: ['ilustracoes'],
     technique: 'Ilustração Digital',
