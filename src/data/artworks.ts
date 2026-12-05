@@ -42,7 +42,7 @@ export const artworks: Artwork[] = [
     ],
     area: 'artista-visual',
     categories: ['passararse', 'deslocc', 'pinturas'],
-    dimensions: '20 X 20cm cada',
+    dimensions: '20 X 20 cm cada',
     year: 2026,
     technique: 'Acrílica',
     description:
@@ -55,7 +55,7 @@ export const artworks: Artwork[] = [
     imageextra: ['/img/artesvisuais/deslocamento_quadrado.webp'],
     area: 'artista-visual',
     categories: ['passararse', 'deslocc', 'gravuras'],
-    dimensions: '29,7 X 21cm',
+    dimensions: '29,7 X 21 cm',
     year: 2024,
     technique: 'Stencil',
     littletechnique: 'Matriz feita em papel paraná, gravado em sulfite A4',
@@ -68,7 +68,7 @@ export const artworks: Artwork[] = [
     image: '/img/artesvisuais/gravuracocotas.webp',
     area: 'artista-visual',
     categories: ['passararse', 'deslocc', 'gravuras'],
-    dimensions: '36,5 X 66,5cm',
+    dimensions: '36,5 X 66,5 cm',
     year: 2026,
     technique: 'Xilogravura',
     littletechnique: 'Matriz entalhada em fundo de gaveta de MDF',
@@ -85,6 +85,20 @@ export const artworks: Artwork[] = [
     littletechnique: 'Pintura de observação realizada na disciplina de Ateliê de Pintura',
     description:
       'Pintura de observação desenvolvida a partir de uma montagem preparada pelo professor Clóvis na disciplina de Ateliê de Pintura. O exercício focou em traduzir para a tinta acrílica a espontaneidade das formas, os contrastes de luz e as diferentes texturas dos elementos dispostos — com destaque para o caimento do tecido —, servindo também como estudo contínuo sobre transparências e reflexos.',
+  },
+  {
+    id: 'cachoeiradoimigrante',
+    title: 'Cachoeira do Imigrante',
+    image: '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante1.png',
+    imageextra: [
+      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante2.png',
+      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante3.png',
+      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante4.png',
+      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante5.png',
+    ],
+    area: 'artista-visual',
+    categories: ['pinturas'],
+    technique: 'Acrílica',
   },
   {
     id: 'resgate',
@@ -133,7 +147,54 @@ export const artworks: Artwork[] = [
     year: 2022,
     technique: 'Gouache',
   },
-
+  {
+    id: 'cocotaprojecao',
+    title: 'Projeção "Comunidade das Cocotas',
+    image: '/img/artesvisuais/projecaococotas.jpg',
+    area: 'artista-visual',
+    categories: ['passararse', 'deslocc'],
+    year: 2025,
+    technique: 'Projeção',
+    littletechnique: 'Projeção das “Cidades Visíveis” no Simpósio Rotas/Rutas IV',
+    description:
+      'Trabalho desenvolvido a partir da sobreposição de três registros: as fotografias que fiz dos ninhos no Quadrado, as imagens do estêncil produzido anteriormente e a foto de uma casa na árvore próxima à minha casa. A ideia dessa montagem é pensar que a cidade é uma só — nós habitamos o mesmo espaço que os pássaros — e que precisamos olhar para cima e prestar atenção nessa convivência.',
+  },
+{
+    id: 'pelotasparapassararse',
+    title: 'Pelotas para Passararse',
+    image: '/img/artesvisuais/pelotaspassararse3.webp',
+    imageextra: [
+      '/img/artesvisuais/pelotaspassararse1.webp',
+      '/img/artesvisuais/pelotaspassararse2.webp',
+      '/img/artesvisuais/pelotaspassararse4.webp',
+    ],
+    area: 'artista-visual',
+    categories: ['passararse', 'deslocc'],
+    dimensions: '29,7 X 21 cm',
+    year: 2026,
+    technique: 'Impresso em sulfite',
+    description:
+      'Zine de bolso produzido a partir de uma folha A4 estruturada apenas por dobras, sem cortes. O trabalho traz no verso um mapa ilustrado da região central de Pelotas e funciona como um convite interativo para que quem o recebe registre — por meio de desenhos ou anotações — seus encontros cotidianos com os pássaros na cidade, redesenhando a cartografia urbana a partir da presença do não-humano e compartilhando esses registros por e-mail.',
+  },
+  {
+    id: 'trafegococotas',
+    title: 'Tráfego de Cocotas',
+    image: '/img/artesvisuais/trafegodecocotas/trafegodecocotas3.png',
+    imageextra: [
+      '/img/artesvisuais/trafegodecocotas/trafegodecocotas2.png',
+      '/img/artesvisuais/trafegodecocotas/trafegodecocotas1.png',
+      '/img/artesvisuais/trafegodecocotas/trafegodecocotas4.png',
+      '/img/artesvisuais/trafegodecocotas/trafegodecocotas5.png',
+    ],
+    area: 'artista-visual',
+    categories: ['passararse', 'deslocc', 'gravuras'],
+    dimensions: '29,7 X 21 cm',
+    year: 2026,
+    technique: 'Serigrafia',
+    littletechnique: 'Técnica de lambe-lambe (Imediações do Jardim do CA-UFPel)',
+    description:
+      'Intervenção pensada como uma placa de sinalização em um espaço de grande circulação, os jardins do Centro de Artes (CA), provocando quem passa a parar e olhar para cima — já que muitas vezes atravessamos o lugar sem notar o canto e o voo das cocotas ali presentes. O título também cria um jogo de palavras com o tráfico ilegal de aves silvestres, crime que historicamente atingiu em cheio as caturritas no Sul do Brasil, forçando deslocamentos e retirando essas aves de seu território de origem.',
+  },
   // --- ILUSTRADOR & DESIGNER ---
   {
     id: 'emotes-twitch',
