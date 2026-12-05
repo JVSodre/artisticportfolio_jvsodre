@@ -70,7 +70,7 @@ export function Sidebar() {
       <div>
         <div className="flex flex-col items-center text-center md:text-left">
           <img
-            src="/img/perfil.png"
+            src="/img/perfil.webp"
             alt="Foto de perfil de João Sodré"
             className="h-50 mb-5"
           />

@@ -31,14 +31,14 @@ export const artworks: Artwork[] = [
 {
     id: 'mecontadatuajanela',
     title: 'Me conta da tua janela',
-    image: '/img/artesvisuais/passararse/mecontadatuajanela.png',
+    image: '/img/artesvisuais/passararse/mecontadatuajanela.webp',
     imageextra: [
-      '/img/artesvisuais/passararse/mecontadatuajanela6.png',
-      '/img/artesvisuais/passararse/mecontadatuajanela2.png',
-      '/img/artesvisuais/passararse/mecontadatuajanela3.png',
-      '/img/artesvisuais/passararse/mecontadatuajanela4.png',
-      '/img/artesvisuais/passararse/mecontadatuajanela5.png',
-      '/img/artesvisuais/passararse/mecontadatuajanela1.png',
+      '/img/artesvisuais/passararse/mecontadatuajanela6.webp',
+      '/img/artesvisuais/passararse/mecontadatuajanela2.webp',
+      '/img/artesvisuais/passararse/mecontadatuajanela3.webp',
+      '/img/artesvisuais/passararse/mecontadatuajanela4.webp',
+      '/img/artesvisuais/passararse/mecontadatuajanela5.webp',
+      '/img/artesvisuais/passararse/mecontadatuajanela1.webp',
     ],
     area: 'artista-visual',
     categories: ['passararse', 'deslocc', 'pinturas'],
@@ -89,12 +89,12 @@ export const artworks: Artwork[] = [
   {
     id: 'cachoeiradoimigrante',
     title: 'Cachoeira do Imigrante',
-    image: '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante1.png',
+    image: '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante1.webp',
     imageextra: [
-      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante2.png',
-      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante3.png',
-      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante4.png',
-      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante5.png',
+      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante2.webp',
+      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante3.webp',
+      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante4.webp',
+      '/img/artesvisuais/cachoeiraimigrante/cachoeiraimigrante5.webp',
     ],
     area: 'artista-visual',
     categories: ['pinturas'],
@@ -103,7 +103,7 @@ export const artworks: Artwork[] = [
   {
     id: 'resgate',
     title: 'Resgate',
-    image: '/img/artesvisuais/resgate.png',
+    image: '/img/artesvisuais/resgate.webp',
     area: 'artista-visual',
     categories: ['pinturas'],
     technique: 'Acrílica',
@@ -141,7 +141,7 @@ export const artworks: Artwork[] = [
   {
     id: 'redondezaspintura',
     title: 'Redondezas',
-    image: '/img/artesvisuais/redondezass.png',
+    image: '/img/artesvisuais/redondezass.webp',
     area: 'artista-visual',
     categories: ['pinturas', 'estudos'],
     year: 2022,
@@ -150,7 +150,7 @@ export const artworks: Artwork[] = [
   {
     id: 'cocotaprojecao',
     title: 'Projeção "Comunidade das Cocotas',
-    image: '/img/artesvisuais/projecaococotas.jpg',
+    image: '/img/artesvisuais/projecaococotas.webp',
     area: 'artista-visual',
     categories: ['passararse', 'deslocc'],
     year: 2025,
@@ -179,12 +179,12 @@ export const artworks: Artwork[] = [
   {
     id: 'trafegococotas',
     title: 'Tráfego de Cocotas',
-    image: '/img/artesvisuais/trafegodecocotas/trafegodecocotas3.png',
+    image: '/img/artesvisuais/trafegodecocotas/trafegodecocotas3.webp',
     imageextra: [
-      '/img/artesvisuais/trafegodecocotas/trafegodecocotas2.png',
-      '/img/artesvisuais/trafegodecocotas/trafegodecocotas1.png',
-      '/img/artesvisuais/trafegodecocotas/trafegodecocotas4.png',
-      '/img/artesvisuais/trafegodecocotas/trafegodecocotas5.png',
+      '/img/artesvisuais/trafegodecocotas/trafegodecocotas2.webp',
+      '/img/artesvisuais/trafegodecocotas/trafegodecocotas1.webp',
+      '/img/artesvisuais/trafegodecocotas/trafegodecocotas4.webp',
+      '/img/artesvisuais/trafegodecocotas/trafegodecocotas5.webp',
     ],
     area: 'artista-visual',
     categories: ['passararse', 'deslocc', 'gravuras'],
@@ -199,7 +199,7 @@ export const artworks: Artwork[] = [
   {
     id: 'emotes-twitch',
     title: 'Emotes — Canal da Twitch',
-    image: '/img/design/emotestwitch.png',
+    image: '/img/design/emotestwitch.webp',
     area: 'designer',
     categories: ['ilustracoes'],
     year: 2024,
@@ -220,7 +220,7 @@ export const artworks: Artwork[] = [
   {
     id: 'homenagem-jorge-braga',
     title: 'Personagens de Jorge Braga (Edição Comemorativa)',
-    image: '/img/design/ilustracaojorge.png',
+    image: '/img/design/ilustracaojorge.webp',
     area: 'designer',
     categories: ['ilustracoes'],
     technique: 'Ilustração Digital',
@@ -231,8 +231,8 @@ export const artworks: Artwork[] = [
   {
     id: 'pequeno-principe-poster',
     title: 'O Pequeno Príncipe',
-    image: '/img/design/posters/front_pequenoprincipe.png',
-    imageextra: ['/img/design/posters/verse_pequenoprincipe.png'],
+    image: '/img/design/posters/front_pequenoprincipe.webp',
+    imageextra: ['/img/design/posters/verse_pequenoprincipe.webp'],
     area: 'designer',
     categories: ['posters', 'design-grafico', 'ilustracoes'],
     year: 2026,
@@ -244,8 +244,8 @@ export const artworks: Artwork[] = [
   {
     id: 'chevy-poster',
     title: 'Nossa vida não vale um Chevrolet',
-    image: '/img/design/posters/chevyfront.png',
-    imageextra: ['/img/design/posters/chevyback.png'],
+    image: '/img/design/posters/chevyfront.webp',
+    imageextra: ['/img/design/posters/chevyback.webp'],
     area: 'designer',
     categories: ['posters', 'design-grafico', 'ilustracoes'],
     year: 2026,
@@ -318,7 +318,7 @@ export const artworks: Artwork[] = [
   {
     id: 'livro-montanha-magica',
     title: 'Capa — A Montanha Mágica',
-    image: '/img/design/livromontanhamagica.png',
+    image: '/img/design/livromontanhamagica.webp',
     area: 'designer',
     categories: ['design-editorial', 'ilustracoes'],
     year: 2024,
@@ -346,7 +346,7 @@ export const artworks: Artwork[] = [
   {
     id: 'adesivos-sathon-2026',
     title: 'Adesivos — SATHON 2026 (Senac)',
-    image: '/img/design/sathon_ico.png',
+    image: '/img/design/sathon_ico.webp',
     area: 'designer',
     categories: ['ilustracoes', 'design-grafico'],
     year: 2026,
@@ -361,7 +361,7 @@ export const artworks: Artwork[] = [
   {
     id: 'princesa-conversa',
     title: 'Princesa: Por Debaixo dos Panos (Conversa)',
-    image: '/img/design/posters/princesaconversa.png',
+    image: '/img/design/posters/princesaconversa.webp',
     area: 'designer',
     categories: ['posters', 'design-grafico'],
     year: 2025,
@@ -370,7 +370,7 @@ export const artworks: Artwork[] = [
   {
     id: 'isabel-petry-conversa',
     title: 'Conversa com Isabel Petry',
-    image: '/img/design/posters/isabelpetryconversa.png',
+    image: '/img/design/posters/isabelpetryconversa.webp',
     area: 'designer',
     categories: ['posters', 'design-grafico'],
     year: 2025,
@@ -379,7 +379,7 @@ export const artworks: Artwork[] = [
   {
     id: 'aqui-no-sul-poster',
     title: 'Aqui, no Sul, os Azuis, Roxos e Cinzas Também (Exposição)',
-    image: '/img/design/posters/aquinosulposter.png',
+    image: '/img/design/posters/aquinosulposter.webp',
     area: 'designer',
     categories: ['posters', 'design-grafico'],
     year: 2026,
@@ -388,7 +388,7 @@ export const artworks: Artwork[] = [
   {
     id: 'conversacoes',
     title: 'ConversAções: Arte e convívio com as cidades',
-    image: '/img/design/posters/conversações.png',
+    image: '/img/design/posters/conversações.webp',
     area: 'designer',
     categories: ['posters', 'design-grafico'],
     year: 2025,
@@ -397,7 +397,7 @@ export const artworks: Artwork[] = [
   {
     id: 'encontro-deslocc',
     title: 'Metodologias DESLOCC',
-    image: '/img/design/posters/encontrodeslocc.png',
+    image: '/img/design/posters/encontrodeslocc.webp',
     area: 'designer',
     categories: ['posters', 'design-grafico'],
     year: 2026,
@@ -406,7 +406,7 @@ export const artworks: Artwork[] = [
   {
     id: 'princesa-expo',
     title: 'Princesa: Por Debaixo dos Panos (Exposição)',
-    image: '/img/design/posters/princesaexpo.png',
+    image: '/img/design/posters/princesaexpo.webp',
     area: 'designer',
     categories: ['posters', 'design-grafico'],
     year: 2025,
@@ -415,7 +415,7 @@ export const artworks: Artwork[] = [
   {
     id: 'auto-da-compadecida',
     title: 'O Auto da Compadecida: O Julgamento',
-    image: '/img/design/posters/autodacompadecida.jpg',
+    image: '/img/design/posters/autodacompadecida.webp',
     area: 'designer',
     categories: ['posters', 'design-grafico'],
     year: 2026,
